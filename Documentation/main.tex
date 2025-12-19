@@ -1,0 +1,39 @@
+\input{preamble.tex}
+
+\title{{\Huge Lab Exercise 2}\\{\small CS ELEC 2C}}
+\author{Alessandro Andrei Araza \and Joshua Kyle Entrata}
+\date{\today}
+
+\begin{document}
+
+    \maketitle
+
+    \begin{abstract}
+        % TODO: Abstract here
+        ABC Supermarkets needs to do an analysis of whether or not their previous customers will accept their year-end sale of offering a gold membership for a cheaper price of \$499 compared to \$999 on the usual days. They wanted to know if their phone call campaigns would accepted by making a predictive model to classify which customers would purchase the offer. For implementation, logistic regression, support vector machines, naive bayes, decision trees, and k-nearest neighbors models were used to evaluate the dataset. Models had undergone cross-validation to ensure the consistency of reuslts. It was found throughout all of the models that someone's year of birth, their purchases (regardless of at the store, online, or what did they buy), and their marital status had a play at determining if they would accept the offer. 
+
+        \vspace{0.5\baselineskip}
+        \noindent
+        % \textbf{Keywords:} TODO: keywords
+    \end{abstract}
+
+    \begin{multicols}{2}
+        \input{intro.tex}
+        \input{method.tex}
+        \input{experiments.tex}
+        \input{rnd.tex}
+        \input{conc.tex}
+    \end{multicols}
+
+    % Include in the bibliography all that was uncited
+    % \cite{mitlohner_characteristics_2016}
+    %
+    % this is a reference \citep{gaines_emotional_1983} vs the regular reference \cite{gaines_emotional_1983}.
+    % \nocite{*}
+
+    % \newpage
+    % \bibliographystyle{apalike2}
+    % \bibliography{citations} % Put the file name only of the .bib files
+    % https://zbib.org/59898e1965a74f2f9d57017519db0564
+
+\end{document}
